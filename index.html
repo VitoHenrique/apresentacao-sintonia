@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apresentação de Campanha | Criativa.Mente</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0F172A; /* Fundo principal escuro */
+            color: #cbd5e1; /* Cor de texto padrão (cinza claro) */
+            overflow-x: hidden;
+        }
+
+        /* Efeito Aurora no background */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 15% 25%, rgba(0, 169, 224, 0.2), transparent 40%),
+                        radial-gradient(circle at 85% 75%, rgba(255, 106, 19, 0.2), transparent 40%);
+            z-index: -1;
+            animation: aurora 25s infinite linear alternate;
+        }
+
+        @keyframes aurora {
+            from { transform: rotate(0deg) scale(1.2); }
+            to { transform: rotate(360deg) scale(1.2); }
+        }
+
+        .brand-cyan { color: #00A9E0; }
+        .bg-brand-cyan { background-color: #00A9E0; }
+        .brand-orange { color: #FF6A13; }
+        .bg-brand-orange { background-color: #FF6A13; }
+
+        .section-title {
+            font-size: 2.5rem; /* 40px */
+            font-weight: 700;
+            margin-bottom: 3rem;
+            text-align: center;
+            letter-spacing: 0.05em; /* Espaçamento de letra */
+        }
+
+        /* Estilo de Card com efeito de vidro (Glassmorphism) */
+        .card {
+            background: rgba(30, 41, 59, 0.5); /* Cor de fundo com transparência */
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-radius: 1rem; /* 16px */
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 2rem;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 0 25px rgba(0, 169, 224, 0.3), 0 0 40px rgba(255, 106, 19, 0.2);
+        }
+        
+        .glow-cyan { text-shadow: 0 0 10px rgba(0, 169, 224, 0.8); }
+        .glow-orange { text-shadow: 0 0 10px rgba(255, 106, 19, 0.8); }
+    </style>
+</head>
+<body class="text-slate-300">
+
+    <!-- Hero Section -->
+    <header class="text-center py-24 md:py-32 px-4 relative overflow-hidden">
+        <div class="absolute inset-0 bg-slate-900/50 backdrop-blur-sm"></div>
+        <div class="relative z-10">
+            <h1 class="text-5xl md:text-6xl font-bold mb-4 text-white">Projeto de Campanha Publicitária</h1>
+            <p class="text-xl md:text-2xl max-w-4xl mx-auto text-slate-300">
+                Lançamento do app <span class="brand-orange font-semibold glow-orange">Sintonia Independente</span>,
+                pela agência <span class="brand-cyan font-semibold glow-cyan">Criativa.Mente</span>.
+            </p>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-12">
+
+        <!-- 1. A Agência -->
+        <section id="agencia" class="my-16">
+            <h2 class="section-title text-white">1. Nossa Agência: <span class="brand-cyan glow-cyan">Criativa.Mente</span></h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-center">
+                    <div class="inline-block p-8 bg-slate-800/50 border border-slate-700 rounded-full shadow-2xl backdrop-blur-md">
+                        <span class="text-6xl font-bold brand-cyan glow-cyan">C</span><span class="text-6xl font-bold brand-orange glow-orange">.</span><span class="text-6xl font-bold text-white">M</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3 class="text-2xl font-semibold mb-4 text-white">Conceito e Identidade</h3>
+                    <p class="mb-4">O nome <strong class="brand-cyan">Criativa.Mente</strong> é um trocadilho que une a criatividade, essencial em nosso trabalho, com a mente e o universo digital (".Mente"). Nossa identidade é construída sobre dois pilares de cores:</p>
+                    <ul class="list-disc list-inside space-y-2">
+                        <li><strong class="text-cyan-400">Azul Ciano:</strong> Representa tecnologia, comunicação e confiança.</li>
+                        <li><strong class="brand-orange">Laranja Vibrante:</strong> Simboliza energia, inovação e a juventude do nosso público.</li>
+                    </ul>
+                    <p class="mt-4">Juntas, essas cores refletem uma agência moderna, focada em resultados dinâmicos e pronta para inovar.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Produto e Público -->
+        <section id="produto" class="my-16 card">
+            <h2 class="section-title text-white">2. O Desafio: Produto e Público-Alvo</h2>
+            <div class="text-center max-w-4xl mx-auto">
+                <h3 class="text-4xl font-bold brand-orange glow-orange mb-4">Sintonia Independente</h3>
+                <p class="text-lg mb-6">Nosso desafio foi lançar o <strong class="font-semibold text-white">"Sintonia Independente"</strong>, um novo aplicativo de streaming de música e podcasts. O grande diferencial do app é seu foco em artistas independentes e conteúdos de nicho, oferecendo uma alternativa autêntica ao mainstream.</p>
+                <div class="border-t-2 border-slate-700 pt-6 mt-6">
+                    <h4 class="text-xl font-semibold mb-2 text-white">Nosso Público-Alvo:</h4>
+                    <p>Jovens adultos de <strong>18 a 30 anos</strong>, universitários e entusiastas de música que valorizam a descoberta e a autenticidade. São pessoas conectadas, que buscam novas sonoridades e fogem do óbvio.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Estratégia de Comunicação -->
+        <section id="estrategia" class="my-16">
+            <h2 class="section-title text-white">3. A Estratégia: O Poder do Modo Imperativo</h2>
+            <p class="text-center max-w-3xl mx-auto mb-10">Para dialogar diretamente com nosso público, a estratégia central da comunicação foi o uso do <strong>Modo Imperativo</strong>. Essa escolha gramatical cria uma chamada para a ação (call to action) direta e energética, perfeita para o tom da nossa campanha.</p>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Cards de Análise -->
+                <div class="card text-center">
+                    <img src="https://placehold.co/100x40/000000/FFFFFF?text=NIKE" alt="Logo Nike" class="h-10 mb-6 mx-auto rounded">
+                    <blockquote class="text-2xl font-semibold italic text-white">"Just do it."</blockquote>
+                    <p class="mt-4 text-slate-400"><strong>Análise:</strong> O imperativo "Do it" é um comando motivacional direto. Um clássico que inspira ação.</p>
+                </div>
+                <div class="card text-center">
+                     <img src="https://placehold.co/100x40/FAFAFA/000000?text=Apple" alt="Logo Apple" class="h-10 mb-6 mx-auto rounded">
+                    <blockquote class="text-2xl font-semibold italic text-white">"Think different."</blockquote>
+                    <p class="mt-4 text-slate-400"><strong>Análise:</strong> "Think" convida o consumidor a mudar sua mentalidade, associando a marca à inovação.</p>
+                </div>
+                <div class="card text-center">
+                    <img src="https://placehold.co/100x40/1DB954/FFFFFF?text=Spotify" alt="Logo Spotify" class="h-10 mb-6 mx-auto rounded">
+                    <blockquote class="text-2xl font-semibold italic text-white">"Listen to everything."</blockquote>
+                    <p class="mt-4 text-slate-400"><strong>Análise:</strong> "Listen" é uma instrução clara que comunica o benefício principal do serviço de forma imediata.</p>
+                </div>
+                 <div class="card text-center">
+                    <img src="https://placehold.co/100x40/FF0000/FFFFFF?text=YouTube" alt="Logo YouTube" class="h-10 mb-6 mx-auto rounded">
+                    <blockquote class="text-2xl font-semibold italic text-white">"Don't stop the music."</blockquote>
+                    <p class="mt-4 text-slate-400"><strong>Análise:</strong> O imperativo negativo "Don't stop" cria um senso de urgência e fluidez.</p>
+                </div>
+                 <div class="card text-center">
+                    <img src="https://placehold.co/100x40/010101/FFFFFF?text=TikTok" alt="Logo TikTok" class="h-10 mb-6 mx-auto rounded">
+                    <blockquote class="text-2xl font-semibold italic text-white">"Make your day."</blockquote>
+                    <p class="mt-4 text-slate-400"><strong>Análise:</strong> "Make" coloca o poder nas mãos do usuário, convidando-o a transformar seu próprio dia.</p>
+                </div>
+                 <div class="card text-center h-full flex flex-col justify-center">
+                    <p class="text-white text-lg">E muitos outros exemplos que inspiraram nossa abordagem direta e impactante.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Peças Publicitárias -->
+        <section id="pecas" class="my-16">
+            <h2 class="section-title text-white">4. A Execução: Nossas Peças Publicitárias</h2>
+            <p class="text-center max-w-3xl mx-auto mb-12">Selecionamos 3 formatos estratégicos para o lançamento, garantindo a presença da marca em pontos-chave da rotina do nosso público.</p>
+
+            <div class="space-y-16">
+                <!-- Peça 1: Busdoor -->
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div class="card p-6">
+                        <div class="bg-slate-900 border border-slate-700 rounded-md p-4 flex flex-col items-center justify-center aspect-[21/10]">
+                            <h4 class="text-2xl font-bold brand-orange glow-orange mb-2 tracking-wider">DESCUBRA. O NOVO. SOM.</h4>
+                             <p class="mb-4 text-slate-300">Baixe o app Sintonia Independente</p>
+                             <div class="w-20 h-20 bg-slate-700 flex items-center justify-center text-sm rounded-md border border-cyan-500/50">QR CODE</div>
+                        </div>
+                         <p class="text-center text-sm mt-2 text-slate-500">[ Mockup de Busdoor ]</p>
+                    </div>
+                    <div>
+                        <h3 class="text-3xl font-bold mb-3 brand-cyan glow-cyan">1. Busdoor</h3>
+                        <p class="mb-4 text-lg">Perfeito para alcançar um público massivo em movimento. A mensagem no vidro traseiro dos ônibus impacta pedestres e motoristas, especialmente jovens em seus trajetos diários.</p>
+                        <ul class="list-disc list-inside text-slate-400">
+                            <li><strong>Medidas:</strong> 2,10 x 1,0 m.</li>
+                            <li><strong>Acabamento:</strong> Adesivo de vinil perfurado.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Peça 2: Wind Banner -->
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                     <div class="md:order-2 card p-6 flex justify-center">
+                        <div class="bg-brand-orange text-white rounded-md p-4 w-48 h-96 flex flex-col items-center justify-center text-center shadow-[0_0_20px_theme(colors.orange.600)]" style="clip-path: ellipse(80% 50% at 50% 50%);">
+                            <h4 class="text-3xl font-bold leading-tight">SINTONIA INDEPENDENTE</h4>
+                            <p>Ouça diferente.</p>
+                        </div>
+                        <p class="text-center text-sm mt-2 text-slate-500 absolute bottom-2">[ Mockup de Wind Banner ]</p>
+                    </div>
+                    <div class="md:order-1">
+                        <h3 class="text-3xl font-bold mb-3 brand-cyan glow-cyan">2. Wind Banner</h3>
+                        <p class="mb-4 text-lg">Ideal para ativações em eventos com alta concentração do nosso público, como festivais e feiras universitárias. Seu movimento atrai o olhar e reforça a presença da marca.</p>
+                         <ul class="list-disc list-inside text-slate-400">
+                            <li><strong>Medidas:</strong> 0,70 x 3,00 m.</li>
+                            <li><strong>Acabamento:</strong> Impressão por sublimação em poliéster.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Peça 3: Folder -->
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div class="card p-6">
+                        <div class="grid grid-cols-3 gap-2 h-48">
+                            <div class="bg-brand-cyan/80 text-white p-3 rounded-lg text-xs flex flex-col justify-between"><strong>FACE 1:</strong><span class="text-sm font-bold">Sua nova Sintonia.</span></div>
+                             <div class="bg-slate-700/80 text-white p-3 rounded-lg text-xs flex flex-col justify-between"><strong>FACE 2:</strong><span>Descubra artistas fora do radar.</span></div>
+                              <div class="bg-slate-700/80 text-white p-3 rounded-lg text-xs flex flex-col justify-between"><strong>FACE 3:</strong><span>Baixe agora.</span></div>
+                        </div>
+                        <p class="text-center text-sm mt-2 text-slate-500">[ Mockup de Folder com dobra sanfona ]</p>
+                    </div>
+                    <div>
+                        <h3 class="text-3xl font-bold mb-3 brand-cyan glow-cyan">3. Folder</h3>
+                        <p class="mb-4 text-lg">Uma peça tátil para entregar informações detalhadas. Perfeito para distribuição nos eventos, explicando os benefícios do app e incluindo um QR Code para download imediato.</p>
+                        <ul class="list-disc list-inside text-slate-400">
+                            <li><strong>Medidas:</strong> Folha A4 (21 x 29,7 cm) com dobra sanfona.</li>
+                            <li><strong>Acabamento:</strong> Papel couché 150g, com laminação fosca e verniz localizado.</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900/50 text-center py-8 mt-12 border-t border-slate-800">
+        <p class="text-slate-400">&copy; 2025 | Projeto desenvolvido pela agência <span class="font-bold brand-cyan glow-cyan">Criativa.Mente</span>.</p>
+        <p class="text-slate-500 text-sm mt-2">Trabalho feito por Victor Henrique Guarnieri para fins educacionais.</p>
+    </footer>
+
+</body>
+</html>
